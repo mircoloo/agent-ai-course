@@ -1,0 +1,3 @@
+I'm currently a Master's student in Artificial Intelligence at the Università di Padova, a program he started in October 2023. He is also scheduled to study at the Universitat Autònoma de Barcelona from September 2024 to February 2025. He holds a Bachelor's degree in Computer Science from the Università di Trento.
+
+His professional experience includes a nine-month role as a Software Developer at TC Consulting and a seven-month student internship at Fondazione Bruno Kessler (FBK) in the cybersecurity department. His top skills include Graph Neural Networks, JavaScript, and HTML5
